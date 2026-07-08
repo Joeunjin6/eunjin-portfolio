@@ -1,0 +1,25 @@
+{
+  "id": "style",
+  "title": "STYLE - AI Outfit Recommendation Service",
+  "description": "컴퓨터 비전과 AI 추천 기술을 활용하여 사용자가 보유한 의류를 분석하고, 날씨와 계절, 스타일을 고려한 맞춤형 코디를 추천하는 AI 기반 패션 서비스",
+  "tags": [
+    "Python",
+    "YOLO",
+    "OpenCV",
+    "React"
+  ],
+  "category": "AI & Computer Vision",
+  "type": "Planned Project",
+  "role": [
+    "Computer Vision 개발",
+    "AI 추천 시스템 개발",
+    "Frontend 개발"
+  ],
+  "features": [
+    "의류 이미지 인식",
+    "AI 코디 추천",
+    "날씨 기반 스타일 추천",
+    "옷장 관리 기능"
+  ],
+  "link": ""
+}

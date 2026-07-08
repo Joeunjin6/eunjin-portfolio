@@ -1,0 +1,20 @@
+{
+  "id": "ongil",
+  "title": "ONGIL - Crosswalk Assistance System",
+  "description": "YOLO 기반 객체 탐지 모델을 활용하여 횡단보도와 신호등을 인식하고, 시각장애인의 안전한 보행을 지원하는 시스템",
+  "tags": ["Python", "YOLO11n", "Ultralytics"],
+  "category": "AI & Computer Vision",
+  "type": "Team Project",
+  "role": [
+    "Computer Vision 개발",
+    "Frontend 개발"
+  ],
+  "features": [
+    "실시간 신호등, 횡단보도 탐지",
+    "시각장애인 안전 보호",
+    "웹, 앱기반 모니터링"
+  ],
+  "link": "https://github.com/2026-gbsw-project-SISO/CV"
+}
+
+

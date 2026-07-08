@@ -1,0 +1,20 @@
+{
+  "id": "zoniq",
+  "title": "ZONIQ - Work Safety Integrated Control System",
+  "description": "컴퓨터 비전 기반 객체 탐지 기술을 활용하여 작업자의 안전을 실시간으로 모니터링하고, 작업 현장을 통합적으로 제어하는 작업안전 통합제어 시스템",
+  "tags": ["Python", "YOLOv8", "OpenCV", "React"],
+"category": "AI & Computer Vision",
+  "type": "Team Project",
+  "role": [
+    "Computer Vision 개발",
+    "Frontend 개발"
+  ],
+  "features": [
+    "실시간 작업자 탐지",
+    "위험 구역 감지",
+    "웹 기반 모니터링",
+    "안전 상태 시각화"
+  ],
+  "link": "https://github.com/SILI-ZonIQ"
+}
+

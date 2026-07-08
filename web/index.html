@@ -3,43 +3,172 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>포트폴리오 & AI 챗봇</title>
+    <title>Jihoon Kim - Computer Vision Engineer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- 헤더 섹션 -->
-    <header>
-        <div class="container">
-            <h1>My Research & Project Portfolio</h1>
-            <p>AI 연구 및 개발 프로젝트 아카이브</p>
+    <nav class="navbar">
+        <div class="nav-logo">은진</div>
+        <div class="nav-menu">
+            <a href="#home">홈</a>
+            <a href="#about">소개</a>
+            <a href="#skills">기술</a>
+            <a href="#projects">프로젝트</a>
+        </div>
+        <button class="nav-chat-btn" id="nav-chat-trigger">AI 챗봇</button>
+    </nav>
+
+    <header id="home" class="hero-section">
+        <div class="hero-content">
+            <span class="sub-title"><span class="dot"></span> Computer Vision Engineer</span>
+            <h1 class="main-title">조은진</h1>
+            <p class="hero-desc">긍정적인 자세로 도전을 즐기며, 끝까지 책임감을 갖고 성장하는 컴퓨터 비전 엔지니어입니다.</p>
+            <div class="hero-buttons">
+                <a href="https://github.com/Joeunjin6" target="_blank" class="btn btn-white">GitHub</a>
+                <a href="mailto:j34232766@gmail.com" class="btn btn-white">Email</a>
+                <!-- <a href="#" class="btn btn-pink"> 이력서</a> -->
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
         </div>
     </header>
 
-    <!-- 메인 콘텐츠 (프로젝트 카드 그리드) -->
-    <main class="container">
-        <section id="portfolio-section">
-            <h2>Featured Projects</h2>
-            <div id="projects-grid" class="projects-grid">
-                <!-- app.js에 의해 동적으로 카드가 삽입되는 공간 -->
-                <p class="loading">프로젝트 로딩 중...</p>
-            </div>
-        </section>
-    </main>
+    <section id="about" class="about-section">
+        <div class="about-container">
+            <p class="about-text-small">안녕하세요, 저는</p>
+            <h2 class="about-main-text">
+            항상 긍정적인 태도로 미지의 기술적 난제에 도전하며, 이론을 넘어 실제 가치를 만들어내는 과정에 몰입합니다. 
+            맡은 태스크는 끝까지 책임지고 고도화하는 완결성을 지향하며,
+             빠르게 진화하는 비전 AI 트렌드를 흡수하고 학습하여 프로덕트의 품질을 지속적으로 증명해 나갑니다.
+            </h2>
+        </div>
+    </section>
 
-    <!-- 푸터 섹션 -->
-    <footer>
-        <div class="container">
-            <p>&copy; 2026 AI Researcher Portfolio. All rights reserved.</p>
+    <section id="skills" class="skills-section">
+        <span class="section-sub-title">기술 스택</span>
+        <h2 class="section-title">도구 & 라이브러리</h2>
+        <div class="skills-grid">
+           <div class="skill-card">
+                <div class="skill-icon pink-bg">🐍</div>
+                <h3>Core Tech & Vision</h3>
+                <p>Python을 기반으로 비전 알고리즘을 구현하고, FastAPI를 활용한 경량화된 AI 모델 서빙 파이프라인을 구축합니다.</p>
+                <div class="skill-tags">
+                    <span class="tag tech-python">Python</span>
+                    <span class="tag tech-fastapi">FastAPI</span>
+                </div>
+            </div>  
+
+           <div class="skill-card">
+                <div class="skill-icon pink-bg">👁️</div>
+                <h3>Computer Vision & AI</h3>
+                <p>Python을 주 언어로 사용하여 YOLO 기반의 고성능 객체 탐지 모델을 개발하고, OpenCV를 활용해 시각 데이터를 정밀하게 전처리합니다.</p>
+                <div class="skill-tags">
+                    <span class="tag tech-python">Python</span>
+                    <span class="tag tech-yolo">YOLO</span>
+                    <span class="tag tech-opencv">OpenCV</span>
+                </div>
+            </div>
+            
+            <div class="skill-card">
+                <div class="skill-icon pink-bg">💻</div>
+                <h3>Frontend</h3>
+                <p>사용자 중심의 직관적이고 반응성이 뛰어난 AI 웹 서비스 인터페이스를 개발합니다.</p>
+                <div class="skill-tags">
+                    <span class="tag tech-react">React</span>
+                    <span class="tag tech-js">JavaScript</span>
+                </div>
+            </div>
+            
+            <div class="skill-card">
+                <div class="skill-icon pink-bg">🎨</div>
+                <h3>UI/UX Design</h3>
+                <p>아이디어를 시각화하고, 유저 친화적인 와이어프레임 및 프로토타입을 설계합니다.</p>
+                <div class="skill-tags">
+                    <span class="tag tech-figma">Figma</span>
+                </div>
+            </div>
+            
+            <div class="skill-card">
+                <div class="skill-icon pink-bg">🤝</div>
+                <h3>Collaboration</h3>
+                <p>체계적인 버전 관리와 원활한 코드 리뷰를 통해 팀 내 유기적인 협업을 리드합니다.</p>
+                <div class="skill-tags">
+                    <span class="tag tech-github">GitHub</span>
+                    <span class="tag tech-git">Git</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <div class="projects-header">
+            <div>
+                <span class="section-sub-title">주요 작업물</span>
+                <h2 class="section-title gradient-text">프로젝트</h2>
+            </div>
+        </div>
+        
+        <div id="projects-grid" class="projects-grid">
+            <p class="loading">프로젝트 로딩 중...</p>
+        </div>
+    </section>
+
+    <section id="chatbot-section" class="chatbot-screen-section">
+        <h2 class="chatbot-screen-title">AI에게 물어보세요</h2>
+        <p class="chatbot-screen-desc">RAG 기반 포트폴리오 어시스턴트 — 프로젝트, 기술 스택, 경험에 대해 자유롭게 질문하세요.</p>
+        <button class="chat-start-btn" id="chat-start-btn">대화 시작하기 ➔</button>
+        
+        <div id="chatbot-widget" class="chatbot-container window-style hidden">
+            </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <h2>연락을 기다릴게요</h2>
+                <p>새로운 프로젝트, 연구 논문, 오픈소스 기여 소식을 가끔씩 받아보세요.</p>
+                <div class="subscribe-box">
+                    <input type="email" placeholder="your@email.com">
+                    <button>구독하기 ➔</button>
+                </div>
+                <div class="footer-socials">
+                    <a href="#">GitHub</a>
+                </div>
+            </div>
+            <div class="footer-right">
+                <div class="footer-links">
+                    <h4>바로가기</h4>
+                    <a href="#home">홈</a>
+                    <a href="#about">소개</a>
+                    <a href="#skills">기술</a>
+                    <a href="#projects">프로젝트</a>
+                    <a href="#chatbot-section">AI 챗봇</a>
+                </div>
+                <div class="footer-info">
+                    <h4>연락처</h4>
+                    <p>j34232766@gmail.com</p>
+                    <p>+82 10-3423-2756</p>
+                    <h4 style="margin-top: 20px;">경북소프트웨어마이스터고등학교</h4>
+                    <p>경상북도 의성군</p>
+                    <p>대한민국</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 조은진. All rights reserved.</p>
+            <div class="footer-policy">
+                <a href="#">개인정보</a> | <a href="#">이용약관</a>
+            </div>
         </div>
     </footer>
 
-    <!-- 챗봇 위젯 자리 -->
-    <div id="chatbot-widget" class="chatbot-container">
-        <!-- widget.js에서 동적으로 UI를 주입합니다 -->
-    </div>
+    
 
-    <!-- 스크립트 연결 -->
     <script src="app.js"></script>
     <script src="widget.js"></script>
 </body>
